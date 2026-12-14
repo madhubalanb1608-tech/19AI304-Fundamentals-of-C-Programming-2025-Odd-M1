@@ -58,8 +58,10 @@ Thus, the program was implemented and executed successfully, and the required ou
   Use `printf()` to display the values of `PI` and `DAYS`.     
 ### Step 6:  
   Stop
-# Program:
-# Output:
+# Program:<img width="1470" height="425" alt="Screenshot 2026-12-14 155606" src="https://github.com/user-attachments/assets/9f9752fa-aab9-43bc-9bea-aa9dc2f7ee46" />
+
+# Output:<img width="1470" height="425" alt="Screenshot 2026-12-14 155606" src="https://github.com/user-attachments/assets/096e8b67-2ad4-434b-adf2-7fcf2d30ede6" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -82,8 +84,10 @@ Thus, the program was implemented and executed successfully, and the required ou
    Display their values using printf().
 ### Step 5:    
    Stop
-# Program:
-# Output:
+# Program:<img width="1331" height="596" alt="Screenshot 2026-12-14 155639" src="https://github.com/user-attachments/assets/4cc05d9f-5d17-488a-a5b4-ca5ee10e32f4" />
+
+# Output:<img width="322" height="245" alt="Screenshot 2026-12-14 155645" src="https://github.com/user-attachments/assets/a561874f-c674-4efb-bde3-28d2d8cdd026" />
+
 # Result: 
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
@@ -121,8 +125,10 @@ Thus, the program was implemented and executed successfully, and the required ou
   Display the results of all operations using printf().
 ### Step 8:   
   Stop
-# Program:
-# Output:
+# Program:<img width="915" height="638" alt="Screenshot 2026-12-14 155930" src="https://github.com/user-attachments/assets/e42c83ee-a299-4db9-b8f3-e3856bb34219" />
+
+# Output:<img width="367" height="585" alt="Screenshot 2026-12-14 155939" src="https://github.com/user-attachments/assets/60cbc6ef-cb31-40e7-8a28-589571afca3f" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -166,8 +172,10 @@ Thus, the program was implemented and executed successfully, and the required ou
    Print "Special Symbol".
 ### Step 8:   
   Stop
-# Program:
-# Output:
+# Program:<img width="1597" height="590" alt="Screenshot 2026-12-14 160201" src="https://github.com/user-attachments/assets/f788f10e-900b-4dfb-b016-9b94c6b0ddf5" />
+
+# Output:<img width="337" height="268" alt="Screenshot 2026-12-14 160209" src="https://github.com/user-attachments/assets/d0ca9257-c790-4f4d-9a45-4fc0367be775" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
